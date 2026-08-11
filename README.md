@@ -243,8 +243,9 @@ Contains Flask HTML templates:
 
 - `index.html` — main interface.
 - `result.html` — displays processing results.
-
+#Project output
 ![output](output1.png)
+![output](output2.png)
 ## Example Output
 
 A parsed resume can be represented in structured JSON similar to:
