@@ -246,23 +246,6 @@ Contains Flask HTML templates:
 #Project output
 ![output](output1.png)
 ![output](output2.png)
-## Example Output
-
-A parsed resume can be represented in structured JSON similar to:
-
-```json
-{
-  "contact": {},
-  "education": [],
-  "experience": [],
-  "skills": [],
-  "projects": [],
-  "certifications": []
-}
-```
-
-The exact output depends on the resume being processed.
-
 ## Testing
 
 Run the project tests using:
